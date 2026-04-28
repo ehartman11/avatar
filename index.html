@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Avatar Showcase</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0d0d1a;
+      color: #e8e8f0;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: linear-gradient(135deg, #1a0533 0%, #0d1a33 100%);
+      border-bottom: 1px solid #2a2a4a;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #a78bfa, #60a5fa, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    header p {
+      margin-top: 0.75rem;
+      font-size: 1.1rem;
+      color: #94a3b8;
+      max-width: 560px;
+      margin-inline: auto;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    .card {
+      background: #13132b;
+      border: 1px solid #2a2a4a;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(100, 80, 200, 0.25);
+    }
+
+    .card-media {
+      width: 100%;
+      aspect-ratio: 9 / 10;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #0a0a1a;
+    }
+
+    .card-media.video-wrapper {
+      aspect-ratio: 16 / 9;
+    }
+
+    .card-media.video-wrapper video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #f1f5f9;
+    }
+
+    .card-description {
+      font-size: 0.95rem;
+      color: #94a3b8;
+      line-height: 1.65;
+      flex: 1;
+    }
+
+    .card-tool {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      width: fit-content;
+    }
+
+    .tool-heygen {
+      background: #1e3a5f;
+      color: #60a5fa;
+      border: 1px solid #2563eb55;
+    }
+
+    .tool-ace {
+      background: #1a3320;
+      color: #34d399;
+      border: 1px solid #10b98155;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #475569;
+      font-size: 0.85rem;
+      border-top: 1px solid #1e1e3a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AI Avatar Showcase</h1>
+    <p>Three AI-generated avatars created with cutting-edge generative AI tools — from the boardroom to the frozen tundra.</p>
+  </header>
+
+  <main>
+
+    <!-- Avatar 1 — Video / HeyGen -->
+    <article class="card">
+      <div class="card-media video-wrapper">
+        <video controls poster="">
+          <source src="SMRs_%20Powering%20America's%20Clean%20Future_720p.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">The Nuclear Advocate</h2>
+        <p class="card-description">
+          An AI-cloned video avatar delivering a compelling message about the promise of Small Modular Reactors (SMRs) as a cornerstone of America's clean-energy future. This avatar mirrors the creator's likeness and voice, generated entirely with HeyGen's video synthesis platform.
+        </p>
+        <span class="card-tool tool-heygen">&#x1F3A5; HeyGen</span>
+      </div>
+    </article>
+
+    <!-- Avatar 2 — Still / HeyGen -->
+    <article class="card">
+      <img
+        class="card-media"
+        src="avatar_1_HeyGen.webp"
+        alt="Professional office avatar"
+        loading="lazy"
+      />
+      <div class="card-body">
+        <h2 class="card-title">The Professional</h2>
+        <p class="card-description">
+          A polished still-image avatar set in a modern office environment. Dressed in professional attire, this HeyGen-generated clone captures a corporate presence — ideal for presentations, LinkedIn, or any formal digital identity.
+        </p>
+        <span class="card-tool tool-heygen">&#x1F5BC;&#xFE0F; HeyGen</span>
+      </div>
+    </article>
+
+    <!-- Avatar 3 — Still / Ace -->
+    <article class="card">
+      <img
+        class="card-media"
+        src="avatar_ace.png"
+        alt="Adventurer in frozen tundra"
+        loading="lazy"
+      />
+      <div class="card-body">
+        <h2 class="card-title">The Tundra Adventurer</h2>
+        <p class="card-description">
+          A bold AI-generated portrait of a trepid explorer braving the frozen tundra — icy winds, vast white wilderness, and relentless determination. Created with Ace, this avatar showcases the dramatic, cinematic imagery possible with modern generative art tools.
+        </p>
+        <span class="card-tool tool-ace">&#x2744;&#xFE0F; Ace</span>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    &copy; 2026 &mdash; AI Avatar Showcase &middot; Built for UAT AI Assignment
+  </footer>
+
+</body>
+</html>
